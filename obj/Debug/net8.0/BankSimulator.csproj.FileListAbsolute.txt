@@ -1,0 +1,14 @@
+/Users/mac/Documents/BankSimulator/bin/Debug/net8.0/BankSimulator
+/Users/mac/Documents/BankSimulator/bin/Debug/net8.0/BankSimulator.deps.json
+/Users/mac/Documents/BankSimulator/bin/Debug/net8.0/BankSimulator.runtimeconfig.json
+/Users/mac/Documents/BankSimulator/bin/Debug/net8.0/BankSimulator.dll
+/Users/mac/Documents/BankSimulator/bin/Debug/net8.0/BankSimulator.pdb
+/Users/mac/Documents/BankSimulator/obj/Debug/net8.0/BankSimulator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Documents/BankSimulator/obj/Debug/net8.0/BankSimulator.AssemblyInfoInputs.cache
+/Users/mac/Documents/BankSimulator/obj/Debug/net8.0/BankSimulator.AssemblyInfo.cs
+/Users/mac/Documents/BankSimulator/obj/Debug/net8.0/BankSimulator.csproj.CoreCompileInputs.cache
+/Users/mac/Documents/BankSimulator/obj/Debug/net8.0/BankSimulator.dll
+/Users/mac/Documents/BankSimulator/obj/Debug/net8.0/refint/BankSimulator.dll
+/Users/mac/Documents/BankSimulator/obj/Debug/net8.0/BankSimulator.pdb
+/Users/mac/Documents/BankSimulator/obj/Debug/net8.0/BankSimulator.genruntimeconfig.cache
+/Users/mac/Documents/BankSimulator/obj/Debug/net8.0/ref/BankSimulator.dll
